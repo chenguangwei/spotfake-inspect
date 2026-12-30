@@ -1,0 +1,52 @@
+{
+  "name": "spotfake-inspect",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and ESM library to inspect PNG AI prompts (A1111, ComfyUI, NovelAI, InvokeAI), JPEG/WebP EXIF & XMP metadata, and C2PA Content Credentials markers.",
+  "type": "module",
+  "main": "./src/inspector.mjs",
+  "exports": {
+    ".": "./src/inspector.mjs"
+  },
+  "bin": {
+    "spotfake-inspect": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/inspector.test.mjs",
+    "start": "node bin/cli.mjs"
+  },
+  "keywords": [
+    "ai-image-forensics",
+    "c2pa",
+    "content-credentials",
+    "exif",
+    "xmp",
+    "png-metadata",
+    "stable-diffusion",
+    "automatic1111",
+    "comfyui",
+    "novelai",
+    "prompt-extractor",
+    "osint",
+    "zero-dependency",
+    "spotfakeai"
+  ],
+  "author": "SpotFakeAI <https://spotfakeai.com>",
+  "license": "MIT",
+  "homepage": "https://spotfakeai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chenguangwei/spotfake-inspect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chenguangwei/spotfake-inspect/issues"
+  }
+}
